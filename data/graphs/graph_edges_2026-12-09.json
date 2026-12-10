@@ -1,0 +1,4397 @@
+[
+  {
+    "source": "student experience",
+    "target": "student life",
+    "weight": 4
+  },
+  {
+    "source": "student experience",
+    "target": "student retention",
+    "weight": 4
+  },
+  {
+    "source": "student life",
+    "target": "student retention",
+    "weight": 4
+  },
+  {
+    "source": "university policy",
+    "target": "university reform",
+    "weight": 4
+  },
+  {
+    "source": "academic collapse",
+    "target": "university reform",
+    "weight": 3
+  },
+  {
+    "source": "education crisis",
+    "target": "educational instability",
+    "weight": 3
+  },
+  {
+    "source": "educational instability",
+    "target": "faculty job insecurity",
+    "weight": 3
+  },
+  {
+    "source": "educational instability",
+    "target": "faculty precarity",
+    "weight": 3
+  },
+  {
+    "source": "educational instability",
+    "target": "university policy",
+    "weight": 3
+  },
+  {
+    "source": "educational instability",
+    "target": "university reform",
+    "weight": 3
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "faculty precarity",
+    "weight": 3
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "university policy",
+    "weight": 3
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "university reform",
+    "weight": 3
+  },
+  {
+    "source": "faculty precarity",
+    "target": "university policy",
+    "weight": 3
+  },
+  {
+    "source": "faculty precarity",
+    "target": "university reform",
+    "weight": 3
+  },
+  {
+    "source": "student experience",
+    "target": "university reform",
+    "weight": 3
+  },
+  {
+    "source": "student life",
+    "target": "university reform",
+    "weight": 3
+  },
+  {
+    "source": "student retention",
+    "target": "university reform",
+    "weight": 3
+  },
+  {
+    "source": "student protest",
+    "target": "university policy",
+    "weight": 3
+  },
+  {
+    "source": "academic collapse",
+    "target": "decline of academia",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "education crisis",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "educational instability",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "faculty job insecurity",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "faculty precarity",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "faculty redundancy",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "higher education crisis",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "academic collapse",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "education crisis",
+    "weight": 2
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "educational decline",
+    "weight": 2
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "educational instability",
+    "weight": 2
+  },
+  {
+    "source": "decline of academia",
+    "target": "education crisis",
+    "weight": 2
+  },
+  {
+    "source": "decline of academia",
+    "target": "educational instability",
+    "weight": 2
+  },
+  {
+    "source": "decline of academia",
+    "target": "faculty job insecurity",
+    "weight": 2
+  },
+  {
+    "source": "decline of academia",
+    "target": "faculty precarity",
+    "weight": 2
+  },
+  {
+    "source": "decline of academia",
+    "target": "faculty redundancy",
+    "weight": 2
+  },
+  {
+    "source": "decline of academia",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "decline of academia",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "education crisis",
+    "target": "educational decline",
+    "weight": 2
+  },
+  {
+    "source": "education crisis",
+    "target": "faculty job insecurity",
+    "weight": 2
+  },
+  {
+    "source": "education crisis",
+    "target": "faculty precarity",
+    "weight": 2
+  },
+  {
+    "source": "education crisis",
+    "target": "faculty redundancy",
+    "weight": 2
+  },
+  {
+    "source": "education crisis",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "education crisis",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "educational decline",
+    "target": "educational instability",
+    "weight": 2
+  },
+  {
+    "source": "educational instability",
+    "target": "faculty redundancy",
+    "weight": 2
+  },
+  {
+    "source": "educational instability",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "educational instability",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "educational instability",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "faculty redundancy",
+    "weight": 2
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "faculty precarity",
+    "target": "faculty redundancy",
+    "weight": 2
+  },
+  {
+    "source": "faculty precarity",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "faculty precarity",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "faculty precarity",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "higher education crisis",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "higher education crisis",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "higher education crisis",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "higher education crisis",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "student experience",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "student life",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "student retention",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "college experience",
+    "weight": 2
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "student engagement",
+    "weight": 2
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "student satisfaction",
+    "weight": 2
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "college experience",
+    "target": "student engagement",
+    "weight": 2
+  },
+  {
+    "source": "college experience",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "college experience",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "college experience",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "college experience",
+    "target": "student satisfaction",
+    "weight": 2
+  },
+  {
+    "source": "college experience",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "student engagement",
+    "target": "student experience",
+    "weight": 2
+  },
+  {
+    "source": "student engagement",
+    "target": "student life",
+    "weight": 2
+  },
+  {
+    "source": "student engagement",
+    "target": "student retention",
+    "weight": 2
+  },
+  {
+    "source": "student engagement",
+    "target": "student satisfaction",
+    "weight": 2
+  },
+  {
+    "source": "student engagement",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "student experience",
+    "target": "student satisfaction",
+    "weight": 2
+  },
+  {
+    "source": "student life",
+    "target": "student satisfaction",
+    "weight": 2
+  },
+  {
+    "source": "student retention",
+    "target": "student satisfaction",
+    "weight": 2
+  },
+  {
+    "source": "student satisfaction",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "educational instability",
+    "target": "student protest",
+    "weight": 2
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "student protest",
+    "weight": 2
+  },
+  {
+    "source": "faculty precarity",
+    "target": "student protest",
+    "weight": 2
+  },
+  {
+    "source": "student protest",
+    "target": "suppressing dissent",
+    "weight": 2
+  },
+  {
+    "source": "student protest",
+    "target": "university reform",
+    "weight": 2
+  },
+  {
+    "source": "suppressing dissent",
+    "target": "university policy",
+    "weight": 2
+  },
+  {
+    "source": "classroom methods",
+    "target": "instructional practice",
+    "weight": 2
+  },
+  {
+    "source": "classroom methods",
+    "target": "participatory instruction",
+    "weight": 2
+  },
+  {
+    "source": "instructional practice",
+    "target": "participatory instruction",
+    "weight": 2
+  },
+  {
+    "source": "accessibility equity",
+    "target": "alliances",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "institutional governance",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "institutional partnerships",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "lack of oversight",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "mentor-student relationship",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "organisational structure",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "accessibility equity",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "institutional governance",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "institutional partnerships",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "lack of oversight",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "mentor-student relationship",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "organisational structure",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "alliances",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "institutional partnerships",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "lack of oversight",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "mentor-student relationship",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "organisational structure",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "institutional governance",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "lack of oversight",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "mentor-student relationship",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "organisational structure",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "institutional partnerships",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "mentor-student relationship",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "organisational structure",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "lack of oversight",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "organisational structure",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "mentor-student relationship",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "organisational structure",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "programme accreditation",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "programme accreditation",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "programme accreditation",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "programme accreditation",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "programme accreditation",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "programme accreditation",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "programme accreditation",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "senior leadership",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "senior leadership",
+    "target": "supporting staff",
+    "weight": 1
+  },
+  {
+    "source": "senior leadership",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "senior leadership",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "senior leadership",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "supporting staff",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "supporting staff",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "supporting staff",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "university administrators",
+    "target": "university leadership",
+    "weight": 1
+  },
+  {
+    "source": "university administrators",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "university leadership",
+    "target": "widening participation",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "academic model breakdown",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "educational decline",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "faculty labour exploitation",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "decline of academia",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "faculty labour exploitation",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "faculty redundancy",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "educational decline",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "faculty labour exploitation",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "faculty labour exploitation",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "faculty labour exploitation",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "faculty redundancy",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "faculty labour exploitation",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "faculty labour exploitation",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "faculty redundancy",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "faculty labour exploitation",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "faculty unemployment",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "faculty unemployment",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty unemployment",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "faculty unemployment",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "faculty unemployment",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "faculty unemployment",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "faculty unemployment",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "faculty unemployment",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "higher education crisis",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "higher education crisis",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "student retention",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "university policy",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "university reform",
+    "target": "unpaid faculty labour",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "admissions selectivity",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "college experience",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "higher education crisis",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "higher education crisis",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "higher education crisis",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "higher education crisis",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "student engagement",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "student retention",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "student satisfaction",
+    "target": "undergraduate pathway",
+    "weight": 1
+  },
+  {
+    "source": "undergraduate pathway",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "administrative abuse",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "authoritarianism",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "bureaucratic obstruction",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "censorship",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "academic collapse",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "authoritarianism",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "bureaucratic obstruction",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "censorship",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "decline of academia",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "education crisis",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "faculty redundancy",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "administrative abuse",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "bureaucratic obstruction",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "censorship",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "decline of academia",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "education crisis",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "faculty redundancy",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "authoritarianism",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "censorship",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "decline of academia",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "education crisis",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "faculty redundancy",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "bureaucratic obstruction",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "decline of academia",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "education crisis",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "faculty redundancy",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "censorship",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "decline of academia",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "freedom of expression",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "faculty redundancy",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "freedom of opinion",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "freedom of expression",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "freedom of speech",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "freedom of opinion",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "legitimacy crisis",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "freedom of speech",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "legitimacy crisis",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "public misinformation",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "political repression",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "public scholarly funding",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "public misinformation",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "public scholarly funding",
+    "target": "regulatory violation",
+    "weight": 1
+  },
+  {
+    "source": "public scholarly funding",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "public scholarly funding",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "public scholarly funding",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "public scholarly funding",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "public scholarly funding",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "public scholarly funding",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "regulatory violation",
+    "target": "silencing criticism",
+    "weight": 1
+  },
+  {
+    "source": "regulatory violation",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "regulatory violation",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "regulatory violation",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "regulatory violation",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "regulatory violation",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "silencing criticism",
+    "target": "state surveillance",
+    "weight": 1
+  },
+  {
+    "source": "silencing criticism",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "silencing criticism",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "silencing criticism",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "silencing criticism",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "state surveillance",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "state surveillance",
+    "target": "suppressing dissent",
+    "weight": 1
+  },
+  {
+    "source": "state surveillance",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "state surveillance",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "suppressing dissent",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "legislation",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "legislation",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "legislation",
+    "target": "university senate",
+    "weight": 1
+  },
+  {
+    "source": "university policy",
+    "target": "university senate",
+    "weight": 1
+  },
+  {
+    "source": "university reform",
+    "target": "university senate",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "admissions selectivity",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "college experience",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "course evaluation",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "curricular design",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "admissions criteria",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "course evaluation",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "curricular design",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "admissions selectivity",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "course evaluation",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "curricular design",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "college experience",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "curricular design",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "course evaluation",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "faculty job insecurity",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "faculty precarity",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "curricular design",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "faculty job insecurity",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "graduate management admission test",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "faculty precarity",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "scholastic aptitude test",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "graduate management admission test",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "student engagement",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "scholastic aptitude test",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "student engagement",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "student engagement",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "student engagement",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "student engagement",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "student engagement",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "student protest",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "student protest",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "student protest",
+    "target": "student satisfaction",
+    "weight": 1
+  },
+  {
+    "source": "student protest",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "student protest",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "student protest",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "student retention",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "student retention",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "student retention",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "student satisfaction",
+    "target": "student wellbeing",
+    "weight": 1
+  },
+  {
+    "source": "student satisfaction",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "student satisfaction",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "student satisfaction",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "student wellbeing",
+    "target": "university administrators",
+    "weight": 1
+  },
+  {
+    "source": "student wellbeing",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "student wellbeing",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "student wellbeing",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "university administrators",
+    "target": "university bylaws",
+    "weight": 1
+  },
+  {
+    "source": "university administrators",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "university administrators",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "university bylaws",
+    "target": "university policy",
+    "weight": 1
+  },
+  {
+    "source": "university bylaws",
+    "target": "university reform",
+    "weight": 1
+  },
+  {
+    "source": "global experience",
+    "target": "international cohorts",
+    "weight": 1
+  },
+  {
+    "source": "global experience",
+    "target": "international mobility",
+    "weight": 1
+  },
+  {
+    "source": "global experience",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "global experience",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "global experience",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "global experience",
+    "target": "study abroad",
+    "weight": 1
+  },
+  {
+    "source": "global experience",
+    "target": "transnational mobility",
+    "weight": 1
+  },
+  {
+    "source": "international cohorts",
+    "target": "international mobility",
+    "weight": 1
+  },
+  {
+    "source": "international cohorts",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "international cohorts",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "international cohorts",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "international cohorts",
+    "target": "study abroad",
+    "weight": 1
+  },
+  {
+    "source": "international cohorts",
+    "target": "transnational mobility",
+    "weight": 1
+  },
+  {
+    "source": "international mobility",
+    "target": "student experience",
+    "weight": 1
+  },
+  {
+    "source": "international mobility",
+    "target": "student life",
+    "weight": 1
+  },
+  {
+    "source": "international mobility",
+    "target": "student retention",
+    "weight": 1
+  },
+  {
+    "source": "international mobility",
+    "target": "study abroad",
+    "weight": 1
+  },
+  {
+    "source": "international mobility",
+    "target": "transnational mobility",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "study abroad",
+    "weight": 1
+  },
+  {
+    "source": "student experience",
+    "target": "transnational mobility",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "study abroad",
+    "weight": 1
+  },
+  {
+    "source": "student life",
+    "target": "transnational mobility",
+    "weight": 1
+  },
+  {
+    "source": "student retention",
+    "target": "study abroad",
+    "weight": 1
+  },
+  {
+    "source": "student retention",
+    "target": "transnational mobility",
+    "weight": 1
+  },
+  {
+    "source": "study abroad",
+    "target": "transnational mobility",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "online learning",
+    "weight": 1
+  },
+  {
+    "source": "instructional practice",
+    "target": "online learning",
+    "weight": 1
+  },
+  {
+    "source": "online learning",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "academic model breakdown",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "artificial intelligence",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "classroom methods",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "education crisis",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "educational decline",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "generative AI",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "instructional practice",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "AI assisted process",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "artificial intelligence",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "classroom methods",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "generative AI",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "instructional practice",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "academic model breakdown",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "classroom methods",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "education crisis",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "educational decline",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "generative AI",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "instructional practice",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "artificial intelligence",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "education crisis",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "educational decline",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "educational instability",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "generative AI",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "classroom methods",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "generative AI",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "instructional practice",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "education crisis",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "generative AI",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "instructional practice",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "educational decline",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "generative AI",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "instructional practice",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "educational instability",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "instructional practice",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "generative AI",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "instructional practice",
+    "target": "intellectual autonomy",
+    "weight": 1
+  },
+  {
+    "source": "instructional practice",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "instructional practice",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "instructional practice",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "instructional practice",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "instructional practice",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "intellectual autonomy",
+    "target": "outdated education model",
+    "weight": 1
+  },
+  {
+    "source": "intellectual autonomy",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "intellectual autonomy",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "intellectual autonomy",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "intellectual autonomy",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "intellectual autonomy",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "outdated education model",
+    "target": "participatory instruction",
+    "weight": 1
+  },
+  {
+    "source": "outdated education model",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "outdated education model",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "outdated education model",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "outdated education model",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "pedagogical innovation",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "participatory instruction",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "pedagogical innovation",
+    "target": "pedagogical methods",
+    "weight": 1
+  },
+  {
+    "source": "pedagogical innovation",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "pedagogical innovation",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "pedagogical methods",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "pedagogical methods",
+    "target": "systemic education failure",
+    "weight": 1
+  },
+  {
+    "source": "research productivity",
+    "target": "systemic education failure",
+    "weight": 1
+  }
+]
