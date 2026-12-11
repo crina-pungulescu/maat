@@ -1,0 +1,910 @@
+[
+  {
+    "id": "student life",
+    "label": "Student Life",
+    "weight": 4,
+    "avg_score": 0.4287,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e",
+      "97c3a338ad78450d9d10d28d6a5ff62c"
+    ]
+  },
+  {
+    "id": "study abroad",
+    "label": "Study Abroad",
+    "weight": 3,
+    "avg_score": 0.462,
+    "article_ids": [
+      "16ebdb3bcd97d61da2093aa20fc8ea32",
+      "916c2a2c7961520971f9e31c55c24150",
+      "97c3a338ad78450d9d10d28d6a5ff62c"
+    ]
+  },
+  {
+    "id": "visa restrictions",
+    "label": "Visa Restrictions",
+    "weight": 1,
+    "avg_score": 0.4175,
+    "article_ids": [
+      "97c3a338ad78450d9d10d28d6a5ff62c"
+    ]
+  },
+  {
+    "id": "tuition fee",
+    "label": "Tuition Fee",
+    "weight": 1,
+    "avg_score": 0.4821,
+    "article_ids": [
+      "21c8539f5d7f94066439ec830b866176"
+    ]
+  },
+  {
+    "id": "tuition affordability",
+    "label": "Tuition Affordability",
+    "weight": 2,
+    "avg_score": 0.431,
+    "article_ids": [
+      "21c8539f5d7f94066439ec830b866176",
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "university policy",
+    "label": "University Policy",
+    "weight": 8,
+    "avg_score": 0.4398,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae",
+      "16ebdb3bcd97d61da2093aa20fc8ea32",
+      "21c8539f5d7f94066439ec830b866176",
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "77edbe7d8d921fa60937a46d186e1127",
+      "916c2a2c7961520971f9e31c55c24150",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "scholarly funding",
+    "label": "Scholarly Funding",
+    "weight": 1,
+    "avg_score": 0.4666,
+    "article_ids": [
+      "21c8539f5d7f94066439ec830b866176"
+    ]
+  },
+  {
+    "id": "public scholarly funding",
+    "label": "Public Scholarly Funding",
+    "weight": 1,
+    "avg_score": 0.4815,
+    "article_ids": [
+      "21c8539f5d7f94066439ec830b866176"
+    ]
+  },
+  {
+    "id": "school budgets",
+    "label": "School Budgets",
+    "weight": 1,
+    "avg_score": 0.423,
+    "article_ids": [
+      "21c8539f5d7f94066439ec830b866176"
+    ]
+  },
+  {
+    "id": "scholarly grant funding",
+    "label": "Scholarly Grant Funding",
+    "weight": 1,
+    "avg_score": 0.5078,
+    "article_ids": [
+      "21c8539f5d7f94066439ec830b866176"
+    ]
+  },
+  {
+    "id": "curricular design",
+    "label": "Curricular Design",
+    "weight": 3,
+    "avg_score": 0.4359,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e"
+    ]
+  },
+  {
+    "id": "pedagogical innovation",
+    "label": "Pedagogical Innovation",
+    "weight": 3,
+    "avg_score": 0.4532,
+    "article_ids": [
+      "16ebdb3bcd97d61da2093aa20fc8ea32",
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "4f0dc4ff2c16ee952ff74521647f3b41"
+    ]
+  },
+  {
+    "id": "student experience",
+    "label": "Student Experience",
+    "weight": 3,
+    "avg_score": 0.4533,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e",
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "student engagement",
+    "label": "Student Engagement",
+    "weight": 2,
+    "avg_score": 0.4593,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e"
+    ]
+  },
+  {
+    "id": "student voice",
+    "label": "Student Voice",
+    "weight": 1,
+    "avg_score": 0.412,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41"
+    ]
+  },
+  {
+    "id": "education crisis",
+    "label": "Education Crisis",
+    "weight": 7,
+    "avg_score": 0.4414,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae",
+      "16ebdb3bcd97d61da2093aa20fc8ea32",
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "916c2a2c7961520971f9e31c55c24150",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "higher education crisis",
+    "label": "Higher Education Crisis",
+    "weight": 5,
+    "avg_score": 0.465,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae",
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "916c2a2c7961520971f9e31c55c24150",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "educational instability",
+    "label": "Educational Instability",
+    "weight": 6,
+    "avg_score": 0.4645,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae",
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "916c2a2c7961520971f9e31c55c24150",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "outdated education model",
+    "label": "Outdated Education Model",
+    "weight": 7,
+    "avg_score": 0.4621,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae",
+      "16ebdb3bcd97d61da2093aa20fc8ea32",
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e",
+      "916c2a2c7961520971f9e31c55c24150",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "university leadership",
+    "label": "University Leadership",
+    "weight": 2,
+    "avg_score": 0.4294,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232"
+    ]
+  },
+  {
+    "id": "university administrators",
+    "label": "University Administrators",
+    "weight": 3,
+    "avg_score": 0.4373,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "university reform",
+    "label": "University Reform",
+    "weight": 4,
+    "avg_score": 0.4569,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "77edbe7d8d921fa60937a46d186e1127",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "adjunct faculty",
+    "label": "Adjunct Faculty",
+    "weight": 4,
+    "avg_score": 0.4144,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "faculty precarity",
+    "label": "Faculty Precarity",
+    "weight": 3,
+    "avg_score": 0.4336,
+    "article_ids": [
+      "4f0dc4ff2c16ee952ff74521647f3b41",
+      "6e6094afeaeda029fd092a3d45481232",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "instructional excellence",
+    "label": "Instructional Excellence",
+    "weight": 2,
+    "avg_score": 0.4287,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "decline of academia",
+    "label": "Decline Of Academia",
+    "weight": 3,
+    "avg_score": 0.4632,
+    "article_ids": [
+      "6e6094afeaeda029fd092a3d45481232",
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "accreditation process",
+    "label": "Accreditation Process",
+    "weight": 1,
+    "avg_score": 0.575,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "accreditation review",
+    "label": "Accreditation Review",
+    "weight": 2,
+    "avg_score": 0.4939,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "accreditation body",
+    "label": "Accreditation Body",
+    "weight": 1,
+    "avg_score": 0.6096,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "accreditation standards",
+    "label": "Accreditation Standards",
+    "weight": 1,
+    "avg_score": 0.5477,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "loss of accreditation",
+    "label": "Loss Of Accreditation",
+    "weight": 2,
+    "avg_score": 0.584,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "accreditation withdrawal",
+    "label": "Accreditation Withdrawal",
+    "weight": 2,
+    "avg_score": 0.5253,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "programme accreditation",
+    "label": "Programme Accreditation",
+    "weight": 2,
+    "avg_score": 0.4833,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "institutional accreditation",
+    "label": "Institutional Accreditation",
+    "weight": 2,
+    "avg_score": 0.5138,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "accreditation compliance",
+    "label": "Accreditation Compliance",
+    "weight": 1,
+    "avg_score": 0.5505,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "accountability",
+    "label": "Accountability",
+    "weight": 1,
+    "avg_score": 0.4261,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "accountability gaps",
+    "label": "Accountability Gaps",
+    "weight": 2,
+    "avg_score": 0.4105,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61",
+      "e9ec62ff382e3ef1399d761382947aa7"
+    ]
+  },
+  {
+    "id": "administrative retaliation",
+    "label": "Administrative Retaliation",
+    "weight": 1,
+    "avg_score": 0.4031,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "regulatory violation",
+    "label": "Regulatory Violation",
+    "weight": 1,
+    "avg_score": 0.4007,
+    "article_ids": [
+      "8e8ee1f7d0106f5fa4a8674eeb6c6b61"
+    ]
+  },
+  {
+    "id": "academic collapse",
+    "label": "Academic Collapse",
+    "weight": 2,
+    "avg_score": 0.4935,
+    "article_ids": [
+      "6e6094afeaeda029fd092a3d45481232",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "educational decline",
+    "label": "Educational Decline",
+    "weight": 2,
+    "avg_score": 0.4926,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "systemic education failure",
+    "label": "Systemic Education Failure",
+    "weight": 2,
+    "avg_score": 0.4514,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "unpaid faculty labour",
+    "label": "Unpaid Faculty Labour",
+    "weight": 1,
+    "avg_score": 0.4021,
+    "article_ids": [
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "faculty job insecurity",
+    "label": "Faculty Job Insecurity",
+    "weight": 1,
+    "avg_score": 0.4883,
+    "article_ids": [
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "faculty redundancy",
+    "label": "Faculty Redundancy",
+    "weight": 2,
+    "avg_score": 0.4522,
+    "article_ids": [
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e",
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "faculty unemployment",
+    "label": "Faculty Unemployment",
+    "weight": 1,
+    "avg_score": 0.4053,
+    "article_ids": [
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "over-enrollment",
+    "label": "Over Enrollment",
+    "weight": 1,
+    "avg_score": 0.4383,
+    "article_ids": [
+      "b311c60c8c5af9a8b6b5e16f1fde1b5c"
+    ]
+  },
+  {
+    "id": "university bylaws",
+    "label": "University Bylaws",
+    "weight": 1,
+    "avg_score": 0.4066,
+    "article_ids": [
+      "6e6094afeaeda029fd092a3d45481232"
+    ]
+  },
+  {
+    "id": "online learning",
+    "label": "Online Learning",
+    "weight": 2,
+    "avg_score": 0.4419,
+    "article_ids": [
+      "19df7593b871d16a5eff5019863ad144",
+      "9e4ce512e19fb5adde0b87d1c9e9ddbf"
+    ]
+  },
+  {
+    "id": "geopolitics",
+    "label": "Geopolitics",
+    "weight": 1,
+    "avg_score": 0.4093,
+    "article_ids": [
+      "16ebdb3bcd97d61da2093aa20fc8ea32"
+    ]
+  },
+  {
+    "id": "foreign affairs",
+    "label": "Foreign Affairs",
+    "weight": 1,
+    "avg_score": 0.5317,
+    "article_ids": [
+      "16ebdb3bcd97d61da2093aa20fc8ea32"
+    ]
+  },
+  {
+    "id": "diplomacy",
+    "label": "Diplomacy",
+    "weight": 1,
+    "avg_score": 0.426,
+    "article_ids": [
+      "16ebdb3bcd97d61da2093aa20fc8ea32"
+    ]
+  },
+  {
+    "id": "canada",
+    "label": "Canada",
+    "weight": 1,
+    "avg_score": 0.4442,
+    "article_ids": [
+      "16ebdb3bcd97d61da2093aa20fc8ea32"
+    ]
+  },
+  {
+    "id": "global experience",
+    "label": "Global Experience",
+    "weight": 2,
+    "avg_score": 0.4324,
+    "article_ids": [
+      "16ebdb3bcd97d61da2093aa20fc8ea32",
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "distance pedagogy",
+    "label": "Distance Pedagogy",
+    "weight": 1,
+    "avg_score": 0.5075,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "undergraduate pathway",
+    "label": "Undergraduate Pathway",
+    "weight": 1,
+    "avg_score": 0.4136,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "postgraduate pathway",
+    "label": "Postgraduate Pathway",
+    "weight": 1,
+    "avg_score": 0.4143,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "international mobility",
+    "label": "International Mobility",
+    "weight": 1,
+    "avg_score": 0.5418,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "cross-border experience",
+    "label": "Cross Border Experience",
+    "weight": 1,
+    "avg_score": 0.4716,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "transnational mobility",
+    "label": "Transnational Mobility",
+    "weight": 1,
+    "avg_score": 0.4973,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "admissions criteria",
+    "label": "Admissions Criteria",
+    "weight": 1,
+    "avg_score": 0.4078,
+    "article_ids": [
+      "916c2a2c7961520971f9e31c55c24150"
+    ]
+  },
+  {
+    "id": "classroom methods",
+    "label": "Classroom Methods",
+    "weight": 3,
+    "avg_score": 0.4728,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e",
+      "9e4ce512e19fb5adde0b87d1c9e9ddbf"
+    ]
+  },
+  {
+    "id": "student retention",
+    "label": "Student Retention",
+    "weight": 1,
+    "avg_score": 0.408,
+    "article_ids": [
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e"
+    ]
+  },
+  {
+    "id": "academic model breakdown",
+    "label": "Academic Model Breakdown",
+    "weight": 2,
+    "avg_score": 0.4711,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e"
+    ]
+  },
+  {
+    "id": "faculty workload",
+    "label": "Faculty Workload",
+    "weight": 1,
+    "avg_score": 0.403,
+    "article_ids": [
+      "7ca0d9d3c4bac9d5a49a1470aaf7123e"
+    ]
+  },
+  {
+    "id": "instructional practice",
+    "label": "Instructional Practice",
+    "weight": 1,
+    "avg_score": 0.4717,
+    "article_ids": [
+      "9e4ce512e19fb5adde0b87d1c9e9ddbf"
+    ]
+  },
+  {
+    "id": "participatory instruction",
+    "label": "Participatory Instruction",
+    "weight": 1,
+    "avg_score": 0.4585,
+    "article_ids": [
+      "9e4ce512e19fb5adde0b87d1c9e9ddbf"
+    ]
+  },
+  {
+    "id": "china",
+    "label": "China",
+    "weight": 1,
+    "avg_score": 0.4758,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae"
+    ]
+  },
+  {
+    "id": "pessimism",
+    "label": "Pessimism",
+    "weight": 1,
+    "avg_score": 0.4608,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae"
+    ]
+  },
+  {
+    "id": "future planning",
+    "label": "Future Planning",
+    "weight": 1,
+    "avg_score": 0.4855,
+    "article_ids": [
+      "0cd29260dd1e8b1f986aa6f8411d0bae"
+    ]
+  },
+  {
+    "id": "pedagogical methods",
+    "label": "Pedagogical Methods",
+    "weight": 1,
+    "avg_score": 0.4287,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "artificial intelligence",
+    "label": "Artificial Intelligence",
+    "weight": 1,
+    "avg_score": 0.5579,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "AI assisted process",
+    "label": "Ai Assisted Process",
+    "weight": 1,
+    "avg_score": 0.4522,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "generative AI",
+    "label": "Generative Ai",
+    "weight": 1,
+    "avg_score": 0.5153,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "analytics",
+    "label": "Analytics",
+    "weight": 1,
+    "avg_score": 0.4237,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "edtech",
+    "label": "Edtech",
+    "weight": 1,
+    "avg_score": 0.4744,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "automated grading",
+    "label": "Automated Grading",
+    "weight": 1,
+    "avg_score": 0.4361,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "algorithmic assessment",
+    "label": "Algorithmic Assessment",
+    "weight": 1,
+    "avg_score": 0.4191,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "research productivity",
+    "label": "Research Productivity",
+    "weight": 1,
+    "avg_score": 0.4672,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "quantitative research",
+    "label": "Quantitative Research",
+    "weight": 1,
+    "avg_score": 0.4038,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "empirical research",
+    "label": "Empirical Research",
+    "weight": 2,
+    "avg_score": 0.4253,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9",
+      "e9ec62ff382e3ef1399d761382947aa7"
+    ]
+  },
+  {
+    "id": "theoretical research",
+    "label": "Theoretical Research",
+    "weight": 1,
+    "avg_score": 0.4717,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "unsustainable model",
+    "label": "Unsustainable Model",
+    "weight": 1,
+    "avg_score": 0.4332,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "decision-making opacity",
+    "label": "Decision Making Opacity",
+    "weight": 1,
+    "avg_score": 0.4142,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "scholastic aptitude test",
+    "label": "Scholastic Aptitude Test",
+    "weight": 1,
+    "avg_score": 0.4534,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "intellectual autonomy",
+    "label": "Intellectual Autonomy",
+    "weight": 1,
+    "avg_score": 0.481,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "politicisation of science",
+    "label": "Politicisation Of Science",
+    "weight": 1,
+    "avg_score": 0.4035,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "scientific expertise",
+    "label": "Scientific Expertise",
+    "weight": 1,
+    "avg_score": 0.4061,
+    "article_ids": [
+      "3b8d97ae5469569dcb522cc10d0058d9"
+    ]
+  },
+  {
+    "id": "scarcity-based exploitation",
+    "label": "Scarcity Based Exploitation",
+    "weight": 1,
+    "avg_score": 0.4151,
+    "article_ids": [
+      "e9ec62ff382e3ef1399d761382947aa7"
+    ]
+  },
+  {
+    "id": "equity initiatives",
+    "label": "Equity Initiatives",
+    "weight": 1,
+    "avg_score": 0.4055,
+    "article_ids": [
+      "e9ec62ff382e3ef1399d761382947aa7"
+    ]
+  },
+  {
+    "id": "sustainability",
+    "label": "Sustainability",
+    "weight": 1,
+    "avg_score": 0.5085,
+    "article_ids": [
+      "e9ec62ff382e3ef1399d761382947aa7"
+    ]
+  },
+  {
+    "id": "environmental sustainability",
+    "label": "Environmental Sustainability",
+    "weight": 1,
+    "avg_score": 0.5463,
+    "article_ids": [
+      "e9ec62ff382e3ef1399d761382947aa7"
+    ]
+  },
+  {
+    "id": "carbon neutrality",
+    "label": "Carbon Neutrality",
+    "weight": 1,
+    "avg_score": 0.4006,
+    "article_ids": [
+      "e9ec62ff382e3ef1399d761382947aa7"
+    ]
+  }
+]
