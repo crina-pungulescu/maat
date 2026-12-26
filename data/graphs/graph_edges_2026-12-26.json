@@ -1,0 +1,662 @@
+[
+  {
+    "source": "democracy",
+    "target": "illiberal democracy",
+    "weight": 1
+  },
+  {
+    "source": "democracy",
+    "target": "political interference",
+    "weight": 1
+  },
+  {
+    "source": "democracy",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "illiberal democracy",
+    "target": "political interference",
+    "weight": 1
+  },
+  {
+    "source": "illiberal democracy",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "political interference",
+    "target": "political repression",
+    "weight": 1
+  },
+  {
+    "source": "accreditation body",
+    "target": "accreditation compliance",
+    "weight": 1
+  },
+  {
+    "source": "accreditation body",
+    "target": "accreditation process",
+    "weight": 1
+  },
+  {
+    "source": "accreditation body",
+    "target": "accreditation review",
+    "weight": 1
+  },
+  {
+    "source": "accreditation body",
+    "target": "accreditation standards",
+    "weight": 1
+  },
+  {
+    "source": "accreditation body",
+    "target": "institutional accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation body",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation compliance",
+    "target": "accreditation process",
+    "weight": 1
+  },
+  {
+    "source": "accreditation compliance",
+    "target": "accreditation review",
+    "weight": 1
+  },
+  {
+    "source": "accreditation compliance",
+    "target": "accreditation standards",
+    "weight": 1
+  },
+  {
+    "source": "accreditation compliance",
+    "target": "institutional accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation compliance",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation process",
+    "target": "accreditation review",
+    "weight": 1
+  },
+  {
+    "source": "accreditation process",
+    "target": "accreditation standards",
+    "weight": 1
+  },
+  {
+    "source": "accreditation process",
+    "target": "institutional accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation process",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation review",
+    "target": "accreditation standards",
+    "weight": 1
+  },
+  {
+    "source": "accreditation review",
+    "target": "institutional accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation review",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation standards",
+    "target": "institutional accreditation",
+    "weight": 1
+  },
+  {
+    "source": "accreditation standards",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "institutional accreditation",
+    "target": "programme accreditation",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "empirical research",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "high-impact research",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "laboratories",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "politicisation of science",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "publication pressure",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "quantitative research",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "contested scientific claims",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "high-impact research",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "laboratories",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "politicisation of science",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "publication pressure",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "quantitative research",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "empirical research",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "laboratories",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "politicisation of science",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "publication pressure",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "quantitative research",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "high-impact research",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "politicisation of science",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "publication pressure",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "quantitative research",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "laboratories",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "publication pressure",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "quantitative research",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "politicisation of science",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "qualitative research",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "quantitative research",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "publication pressure",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "quantitative research",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "qualitative research",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "quantitative research",
+    "target": "reporting clarity",
+    "weight": 1
+  },
+  {
+    "source": "quantitative research",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "quantitative research",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "quantitative research",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "quantitative research",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "quantitative research",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "quantitative research",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "reporting clarity",
+    "target": "research collaboration",
+    "weight": 1
+  },
+  {
+    "source": "reporting clarity",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "reporting clarity",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "reporting clarity",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "reporting clarity",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "reporting clarity",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "research productivity",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "research collaboration",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "research productivity",
+    "target": "scholarly endowments",
+    "weight": 1
+  },
+  {
+    "source": "research productivity",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "research productivity",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "research productivity",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "scholarly endowments",
+    "target": "science communication",
+    "weight": 1
+  },
+  {
+    "source": "scholarly endowments",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "scholarly endowments",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "science communication",
+    "target": "scientific expertise",
+    "weight": 1
+  },
+  {
+    "source": "science communication",
+    "target": "theoretical research",
+    "weight": 1
+  },
+  {
+    "source": "scientific expertise",
+    "target": "theoretical research",
+    "weight": 1
+  }
+]
